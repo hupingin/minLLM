@@ -1,0 +1,68 @@
+The sun rises in the east.
+The sun sets in the west.
+The moon rises in the east.
+The moon sets in the west.
+A cat sits on the mat.
+A dog sits on the mat.
+A bird sits on the wire.
+The cat sleeps in the box.
+The dog sleeps in the box.
+The bird sleeps in the nest.
+Hello, world.
+Hello, C language.
+Hello, neural network.
+The model learns from text.
+The model learns from data.
+The model learns from mistakes.
+Training makes the loss go down.
+Training makes the loss go down slowly.
+Training makes the model get better.
+One two three four five.
+One two three four six.
+One two three four seven.
+Left is the opposite of right.
+Up is the opposite of down.
+Hot is the opposite of cold.
+Big is the opposite of small.
+Fast is the opposite of slow.
+Light is the opposite of dark.
+The quick brown fox jumps over the lazy dog.
+The quick brown fox jumps over the lazy cat.
+The quick brown fox jumps over the lazy bird.
+I write C code every day.
+I write C code every night.
+I read C code every day.
+I read C code every night.
+A neural network has an input layer.
+A neural network has a hidden layer.
+A neural network has an output layer.
+An input layer takes the data.
+A hidden layer finds the pattern.
+An output layer gives the answer.
+Forward pass gives a prediction.
+Backward pass gives a gradient.
+Update step gives a new weight.
+Gradient descent is slow but sure.
+Adam is fast and adaptive.
+The learning rate controls the step size.
+Too big a step and the loss explodes.
+Too small a step and the loss crawls.
+Just right and the loss falls smoothly.
+人工智能就是让机器学会模式.
+人工智能就是让机器学会规律.
+人工智能就是让机器学会预测.
+机器从文本中学习语言的统计规律.
+机器从代码中学习语法的统计规律.
+机器从数据中学习世界的统计规律.
+学习就是不断减小预测误差的过程.
+训练就是不断调整模型参数的过程.
+推理就是用训练好的模型做预测.
+一个字节就是一个最小单位.
+一个字符就是一个最小单位.
+一个单词就是一个最小单位.
+词表越大模型越复杂.
+词表越小模型越简单.
+上下文越长模型越聪明.
+End of the sample corpus.
+End of the sample file.
+End of the sample data.
