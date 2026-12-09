@@ -161,7 +161,8 @@ typedef struct {
 
 /* 缓存：前向传播的中间结果。反向传播要复用它们，所以必须保存下来。
  * 单独定义结构体是为了让模块之间的接口干净（只传指针，不传一堆局部数组）。
- * MLP 与 Transformer 的缓存互不重叠（按 arch 条件分配），free 时统一释放即可。*/
+ * 分三块：共用区（两种架构都用的 ctx/logits/probs/dlogits）、MLP 专用区、
+ * Transformer 专用区；申请时按 arch 只建用得到的那块，free 时统一释放即可。*/
 typedef struct {
     int32_t *ctx;              /* 本次前向用到的上下文 token id：C 个（两种架构都要，反向要把梯度写回嵌入表）*/
     float   *logits;           /* 输出层原始打分：V（softmax 之前） */

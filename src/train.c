@@ -128,7 +128,7 @@ static void generate_text(const Model *m, const char *prompt, int nchars, float 
  * ---------------------------------------------------------------------------- */
 int train_run(const AiArgs *a)
 {
-    double t0 = ai_now();                              /* 记录开始时刻（CPU 时间）*/
+    double   t0 = ai_now();                           /* 记录开始时刻（挂钟时间，见 util.c 的说明）*/
 
     /* ---- 步骤 1：准备数据 ---- */
     Dataset ds;                                        /* 数据集结构体（栈上分配，内部缓冲在堆上）*/
